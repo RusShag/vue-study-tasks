@@ -1,0 +1,2 @@
+<template><section class="not-found"><p class="eyebrow">ОШИБКА 404</p><h1>Такой страницы нет</h1><p>Возможно, ссылка устарела или адрес введён с ошибкой.</p><RouterLink class="button button--primary" to="/">Вернуться на главную</RouterLink></section></template>
+<script setup>import { RouterLink } from 'vue-router'</script>
